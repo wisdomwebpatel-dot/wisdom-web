@@ -1,0 +1,337 @@
+{% extends "base.html" %}
+
+{% block title %}About WisdomWeb - Expert IT Solutions Team{% endblock %}
+
+{% block description %}Learn about WisdomWeb's mission, values, and expert team. We're passionate about delivering innovative IT solutions that drive business growth and success.{% endblock %}
+
+{% block content %}
+<section class="py-5 mt-5">
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-4">About WisdomWeb</h1>
+                <p class="lead text-muted mb-4">
+                    We are a passionate team of technology experts dedicated to transforming businesses 
+                    through innovative IT solutions. With years of experience and a commitment to excellence, 
+                    we help companies navigate the digital landscape and achieve their goals.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="{{ url_for('contact') }}" class="btn btn-info btn-lg">
+                        <i class="fas fa-handshake me-2"></i>Work With Us
+                    </a>
+                    <a href="#team" class="btn btn-outline-info btn-lg">
+                        <i class="fas fa-users me-2"></i>Meet Our Team
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="https://pixabay.com/get/g7d932f4841cdea16125590be8cdefc188f46ebf24e33924149f6f5f107838375193215bd51762ae51c1039293536498b610b9d0e0e40f9e42e3d60d2763d53bf_1280.jpg" 
+                     alt="WisdomWeb Team" 
+                     class="img-fluid rounded shadow-lg">
+            </div>
+        </div>
+
+        <!-- Mission & Vision -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="card h-100 bg-secondary border-0 shadow-sm">
+                            <div class="card-body text-center p-5">
+                                <i class="fas fa-bullseye fa-3x text-info mb-4"></i>
+                                <h3 class="card-title mb-3">Our Mission</h3>
+                                <p class="card-text text-muted">
+                                    To empower businesses with cutting-edge technology solutions that drive growth, 
+                                    efficiency, and innovation. We believe in creating digital experiences that 
+                                    make a real difference in our clients' success.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="card h-100 bg-secondary border-0 shadow-sm">
+                            <div class="card-body text-center p-5">
+                                <i class="fas fa-eye fa-3x text-info mb-4"></i>
+                                <h3 class="card-title mb-3">Our Vision</h3>
+                                <p class="card-text text-muted">
+                                    To be the leading IT solutions provider, recognized for our expertise, 
+                                    innovation, and commitment to client success. We envision a future where 
+                                    technology seamlessly enhances every aspect of business operations.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Core Values -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h2 class="display-6 fw-bold text-center mb-5">Our Core Values</h2>
+                
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="text-center">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 80px; height: 80px;">
+                                <i class="fas fa-star fa-2x"></i>
+                            </div>
+                            <h5>Excellence</h5>
+                            <p class="text-muted">
+                                We strive for perfection in every project, delivering solutions that exceed expectations.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="text-center">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 80px; height: 80px;">
+                                <i class="fas fa-lightbulb fa-2x"></i>
+                            </div>
+                            <h5>Innovation</h5>
+                            <p class="text-muted">
+                                We embrace new technologies and creative approaches to solve complex challenges.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="text-center">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 80px; height: 80px;">
+                                <i class="fas fa-handshake fa-2x"></i>
+                            </div>
+                            <h5>Integrity</h5>
+                            <p class="text-muted">
+                                We build trust through transparency, honesty, and ethical business practices.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="text-center">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 80px; height: 80px;">
+                                <i class="fas fa-users fa-2x"></i>
+                            </div>
+                            <h5>Collaboration</h5>
+                            <p class="text-muted">
+                                We work closely with our clients as partners in their digital transformation journey.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Team Section -->
+        <div id="team" class="row mb-5">
+            <div class="col-12">
+                <div class="bg-dark rounded p-5">
+                    <h2 class="display-6 fw-bold text-center mb-5">Meet Our Expert Team</h2>
+                    
+                    <div class="row g-4">
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card bg-secondary border-0 text-center h-100">
+                                <div class="card-body p-4">
+                                    <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                         style="width: 80px; height: 80px;">
+                                        <i class="fas fa-user-tie fa-2x"></i>
+                                    </div>
+                                    <h5 class="card-title">Sarah Johnson</h5>
+                                    <p class="text-info mb-2">CEO & Founder</p>
+                                    <p class="card-text text-muted small">
+                                        10+ years of experience in technology leadership and business strategy. 
+                                        Passionate about driving digital transformation.
+                                    </p>
+                                    <div class="social-links">
+                                        <a href="#" class="text-info me-2"><i class="fab fa-linkedin"></i></a>
+                                        <a href="#" class="text-info me-2"><i class="fab fa-twitter"></i></a>
+                                        <a href="#" class="text-info"><i class="fas fa-envelope"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card bg-secondary border-0 text-center h-100">
+                                <div class="card-body p-4">
+                                    <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                         style="width: 80px; height: 80px;">
+                                        <i class="fas fa-code fa-2x"></i>
+                                    </div>
+                                    <h5 class="card-title">Michael Chen</h5>
+                                    <p class="text-info mb-2">Lead Developer</p>
+                                    <p class="card-text text-muted small">
+                                        Full-stack developer with expertise in modern frameworks and cloud technologies. 
+                                        Loves building scalable solutions.
+                                    </p>
+                                    <div class="social-links">
+                                        <a href="#" class="text-info me-2"><i class="fab fa-linkedin"></i></a>
+                                        <a href="#" class="text-info me-2"><i class="fab fa-github"></i></a>
+                                        <a href="#" class="text-info"><i class="fas fa-envelope"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card bg-secondary border-0 text-center h-100">
+                                <div class="card-body p-4">
+                                    <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                         style="width: 80px; height: 80px;">
+                                        <i class="fas fa-paint-brush fa-2x"></i>
+                                    </div>
+                                    <h5 class="card-title">Emily Rodriguez</h5>
+                                    <p class="text-info mb-2">UX/UI Designer</p>
+                                    <p class="card-text text-muted small">
+                                        Creative designer focused on user-centered design and creating intuitive 
+                                        experiences that delight users.
+                                    </p>
+                                    <div class="social-links">
+                                        <a href="#" class="text-info me-2"><i class="fab fa-linkedin"></i></a>
+                                        <a href="#" class="text-info me-2"><i class="fab fa-dribbble"></i></a>
+                                        <a href="#" class="text-info"><i class="fas fa-envelope"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card bg-secondary border-0 text-center h-100">
+                                <div class="card-body p-4">
+                                    <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                         style="width: 80px; height: 80px;">
+                                        <i class="fas fa-chart-line fa-2x"></i>
+                                    </div>
+                                    <h5 class="card-title">David Kim</h5>
+                                    <p class="text-info mb-2">SEO Specialist</p>
+                                    <p class="card-text text-muted small">
+                                        Digital marketing expert with deep knowledge in SEO, analytics, and 
+                                        growth hacking strategies.
+                                    </p>
+                                    <div class="social-links">
+                                        <a href="#" class="text-info me-2"><i class="fab fa-linkedin"></i></a>
+                                        <a href="#" class="text-info me-2"><i class="fab fa-twitter"></i></a>
+                                        <a href="#" class="text-info"><i class="fas fa-envelope"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card bg-secondary border-0 text-center h-100">
+                                <div class="card-body p-4">
+                                    <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                         style="width: 80px; height: 80px;">
+                                        <i class="fas fa-mobile-alt fa-2x"></i>
+                                    </div>
+                                    <h5 class="card-title">Jessica Wright</h5>
+                                    <p class="text-info mb-2">Mobile Developer</p>
+                                    <p class="card-text text-muted small">
+                                        Specialist in iOS and Android development with experience in both 
+                                        native and cross-platform solutions.
+                                    </p>
+                                    <div class="social-links">
+                                        <a href="#" class="text-info me-2"><i class="fab fa-linkedin"></i></a>
+                                        <a href="#" class="text-info me-2"><i class="fab fa-github"></i></a>
+                                        <a href="#" class="text-info"><i class="fas fa-envelope"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4 col-md-6">
+                            <div class="card bg-secondary border-0 text-center h-100">
+                                <div class="card-body p-4">
+                                    <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                         style="width: 80px; height: 80px;">
+                                        <i class="fas fa-project-diagram fa-2x"></i>
+                                    </div>
+                                    <h5 class="card-title">Alex Thompson</h5>
+                                    <p class="text-info mb-2">Project Manager</p>
+                                    <p class="card-text text-muted small">
+                                        Experienced project manager ensuring smooth delivery and excellent 
+                                        client communication throughout the development process.
+                                    </p>
+                                    <div class="social-links">
+                                        <a href="#" class="text-info me-2"><i class="fab fa-linkedin"></i></a>
+                                        <a href="#" class="text-info me-2"><i class="fab fa-twitter"></i></a>
+                                        <a href="#" class="text-info"><i class="fas fa-envelope"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Company Stats -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h2 class="display-6 fw-bold text-center mb-5">Our Track Record</h2>
+                
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6 text-center">
+                        <div class="card bg-info text-dark border-0 h-100">
+                            <div class="card-body">
+                                <div class="display-4 fw-bold mb-2">100+</div>
+                                <h6>Projects Completed</h6>
+                                <p class="small mb-0">Successful projects delivered on time and within budget</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6 text-center">
+                        <div class="card bg-info text-dark border-0 h-100">
+                            <div class="card-body">
+                                <div class="display-4 fw-bold mb-2">50+</div>
+                                <h6>Happy Clients</h6>
+                                <p class="small mb-0">Long-term partnerships with satisfied customers</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6 text-center">
+                        <div class="card bg-info text-dark border-0 h-100">
+                            <div class="card-body">
+                                <div class="display-4 fw-bold mb-2">5+</div>
+                                <h6>Years Experience</h6>
+                                <p class="small mb-0">Proven expertise in the IT industry</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6 text-center">
+                        <div class="card bg-info text-dark border-0 h-100">
+                            <div class="card-body">
+                                <div class="display-4 fw-bold mb-2">24/7</div>
+                                <h6>Support Available</h6>
+                                <p class="small mb-0">Round-the-clock assistance for our clients</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="text-center">
+            <div class="bg-secondary rounded p-5">
+                <h3 class="fw-bold mb-3">Ready to Start Your Next Project?</h3>
+                <p class="lead text-muted mb-4">
+                    Let's discuss how our expert team can help bring your vision to life and drive your business forward.
+                </p>
+                <a href="{{ url_for('contact') }}" class="btn btn-info btn-lg">
+                    <i class="fas fa-rocket me-2"></i>Get Started Today
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

@@ -1,0 +1,313 @@
+{% extends "base.html" %}
+
+{% block title %}Contact WisdomWeb - Get Your IT Project Started{% endblock %}
+
+{% block description %}Contact WisdomWeb for professional IT services. Get in touch for web development, mobile apps, SEO optimization, and UI/UX design consultations.{% endblock %}
+
+{% block content %}
+<section class="py-5 mt-5">
+    <div class="container">
+        <!-- Header -->
+        <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold mb-3">Get In Touch</h1>
+            <p class="lead text-muted">Ready to start your next project? Let's discuss how we can help bring your vision to life.</p>
+        </div>
+
+        <div class="row g-5">
+            <!-- Contact Form -->
+            <div class="col-lg-8">
+                <div class="card shadow-lg border-0">
+                    <div class="card-body p-5">
+                        <h3 class="fw-bold mb-4">Send Us a Message</h3>
+                        
+                        <form method="POST" action="{{ url_for('contact') }}" class="needs-validation" novalidate>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="name" class="form-label">Full Name *</label>
+                                    <input type="text" 
+                                           class="form-control" 
+                                           id="name" 
+                                           name="name" 
+                                           required
+                                           placeholder="Enter your full name">
+                                    <div class="invalid-feedback">
+                                        Please provide your full name.
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="email" class="form-label">Email Address *</label>
+                                    <input type="email" 
+                                           class="form-control" 
+                                           id="email" 
+                                           name="email" 
+                                           required
+                                           placeholder="your.email@example.com">
+                                    <div class="invalid-feedback">
+                                        Please provide a valid email address.
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="phone" class="form-label">Phone Number</label>
+                                    <input type="tel" 
+                                           class="form-control" 
+                                           id="phone" 
+                                           name="phone"
+                                           placeholder="+1 (555) 123-4567">
+                                </div>
+                                
+                                <div class="col-md-6">
+                                    <label for="company" class="form-label">Company Name</label>
+                                    <input type="text" 
+                                           class="form-control" 
+                                           id="company" 
+                                           name="company"
+                                           placeholder="Your company name">
+                                </div>
+                                
+                                <div class="col-12">
+                                    <label for="service" class="form-label">Service Interested In</label>
+                                    <select class="form-select" id="service" name="service">
+                                        <option value="">Select a service...</option>
+                                        <option value="web-development">Web Development</option>
+                                        <option value="mobile-apps">Mobile App Development</option>
+                                        <option value="seo">SEO Optimization</option>
+                                        <option value="ui-ux">UI/UX Design</option>
+                                        <option value="consultation">Free Consultation</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <label for="budget" class="form-label">Project Budget</label>
+                                    <select class="form-select" id="budget" name="budget">
+                                        <option value="">Select budget range...</option>
+                                        <option value="under-5k">Under $5,000</option>
+                                        <option value="5k-15k">$5,000 - $15,000</option>
+                                        <option value="15k-50k">$15,000 - $50,000</option>
+                                        <option value="50k-plus">$50,000+</option>
+                                        <option value="discuss">Let's discuss</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <label for="timeline" class="form-label">Project Timeline</label>
+                                    <select class="form-select" id="timeline" name="timeline">
+                                        <option value="">Select timeline...</option>
+                                        <option value="asap">ASAP</option>
+                                        <option value="1-month">Within 1 month</option>
+                                        <option value="1-3-months">1-3 months</option>
+                                        <option value="3-6-months">3-6 months</option>
+                                        <option value="6-months-plus">6+ months</option>
+                                        <option value="flexible">Flexible</option>
+                                    </select>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <label for="message" class="form-label">Project Details *</label>
+                                    <textarea class="form-control" 
+                                              id="message" 
+                                              name="message" 
+                                              rows="5" 
+                                              required
+                                              placeholder="Tell us about your project, goals, and any specific requirements..."></textarea>
+                                    <div class="invalid-feedback">
+                                        Please provide project details.
+                                    </div>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" 
+                                               type="checkbox" 
+                                               id="newsletter" 
+                                               name="newsletter" 
+                                               value="yes">
+                                        <label class="form-check-label" for="newsletter">
+                                            Subscribe to our newsletter for latest tech insights and tips
+                                        </label>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-info btn-lg w-100">
+                                        <i class="fas fa-paper-plane me-2"></i>Send Message
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="col-lg-4">
+                <div class="sticky-top" style="top: 100px;">
+                    <!-- Contact Details -->
+                    <div class="card bg-secondary border-0 shadow-sm mb-4">
+                        <div class="card-body p-4">
+                            <h5 class="fw-bold mb-4">Contact Information</h5>
+                            
+                            <div class="d-flex align-items-start mb-3">
+                                <i class="fas fa-map-marker-alt fa-lg text-info me-3 mt-1"></i>
+                                <div>
+                                    <h6 class="mb-1">Office Address</h6>
+                                    <p class="text-muted small mb-0">
+                                        123 Tech Street<br>
+                                        Digital City, DC 12345<br>
+                                        United States
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex align-items-start mb-3">
+                                <i class="fas fa-phone fa-lg text-info me-3 mt-1"></i>
+                                <div>
+                                    <h6 class="mb-1">Phone Number</h6>
+                                    <p class="text-muted small mb-0">
+                                        <a href="tel:+15551234567" class="text-decoration-none text-muted">+1 (555) 123-4567</a>
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex align-items-start mb-3">
+                                <i class="fas fa-envelope fa-lg text-info me-3 mt-1"></i>
+                                <div>
+                                    <h6 class="mb-1">Email Address</h6>
+                                    <p class="text-muted small mb-0">
+                                        <a href="mailto:info@wisdomweb.com" class="text-decoration-none text-muted">info@wisdomweb.com</a>
+                                    </p>
+                                </div>
+                            </div>
+                            
+                            <div class="d-flex align-items-start">
+                                <i class="fas fa-clock fa-lg text-info me-3 mt-1"></i>
+                                <div>
+                                    <h6 class="mb-1">Business Hours</h6>
+                                    <p class="text-muted small mb-0">
+                                        Mon - Fri: 9:00 AM - 6:00 PM<br>
+                                        Sat: 10:00 AM - 4:00 PM<br>
+                                        Sun: Closed
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div class="card bg-secondary border-0 shadow-sm mb-4">
+                        <div class="card-body p-4 text-center">
+                            <h5 class="fw-bold mb-3">Follow Us</h5>
+                            <div class="d-flex justify-content-center gap-3">
+                                <a href="#" class="btn btn-outline-info btn-sm">
+                                    <i class="fab fa-linkedin"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-info btn-sm">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-info btn-sm">
+                                    <i class="fab fa-facebook"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-info btn-sm">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                                <a href="#" class="btn btn-outline-info btn-sm">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quick Response -->
+                    <div class="card bg-info text-dark border-0">
+                        <div class="card-body p-4 text-center">
+                            <i class="fas fa-clock fa-2x mb-3"></i>
+                            <h6 class="fw-bold">Quick Response</h6>
+                            <p class="small mb-0">
+                                We typically respond to all inquiries within 2-4 hours during business hours.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <h3 class="fw-bold text-center mb-4">Frequently Asked Questions</h3>
+                
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="card bg-dark border-0 h-100">
+                            <div class="card-body p-4">
+                                <h6 class="fw-bold text-info mb-2">How long does a typical project take?</h6>
+                                <p class="text-muted small mb-0">
+                                    Project timelines vary depending on complexity. Simple websites take 2-4 weeks, 
+                                    while complex applications can take 3-6 months. We'll provide a detailed timeline after understanding your requirements.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="card bg-dark border-0 h-100">
+                            <div class="card-body p-4">
+                                <h6 class="fw-bold text-info mb-2">Do you provide ongoing support?</h6>
+                                <p class="text-muted small mb-0">
+                                    Yes! We offer comprehensive maintenance and support packages to keep your 
+                                    website or application running smoothly, secure, and up-to-date.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="card bg-dark border-0 h-100">
+                            <div class="card-body p-4">
+                                <h6 class="fw-bold text-info mb-2">What technologies do you work with?</h6>
+                                <p class="text-muted small mb-0">
+                                    We work with modern technologies including React, Vue.js, Node.js, Python, 
+                                    mobile frameworks like React Native and Flutter, and cloud platforms like AWS and Azure.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="card bg-dark border-0 h-100">
+                            <div class="card-body p-4">
+                                <h6 class="fw-bold text-info mb-2">Can you help with existing projects?</h6>
+                                <p class="text-muted small mb-0">
+                                    Absolutely! We can help improve, maintain, or completely redesign existing 
+                                    websites and applications. We'll assess your current solution and recommend the best approach.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+// Form validation
+(function() {
+    'use strict';
+    window.addEventListener('load', function() {
+        var forms = document.getElementsByClassName('needs-validation');
+        var validation = Array.prototype.filter.call(forms, function(form) {
+            form.addEventListener('submit', function(event) {
+                if (form.checkValidity() === false) {
+                    event.preventDefault();
+                    event.stopPropagation();
+                }
+                form.classList.add('was-validated');
+            }, false);
+        });
+    }, false);
+})();
+</script>
+{% endblock %}

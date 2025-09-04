@@ -1,0 +1,199 @@
+{% extends "base.html" %}
+
+{% block title %}{{ post.title }} - WisdomWeb Blog{% endblock %}
+
+{% block description %}{{ post.excerpt }}{% endblock %}
+
+{% block og_title %}{{ post.title }} - WisdomWeb Blog{% endblock %}
+{% block og_description %}{{ post.excerpt }}{% endblock %}
+
+{% block content %}
+<article class="py-5 mt-5">
+    <div class="container">
+        <!-- Article Header -->
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="mb-4">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="{{ url_for('index') }}" class="text-decoration-none">Home</a></li>
+                            <li class="breadcrumb-item"><a href="{{ url_for('blog') }}" class="text-decoration-none">Blog</a></li>
+                            <li class="breadcrumb-item active" aria-current="page">{{ post.title[:30] }}...</li>
+                        </ol>
+                    </nav>
+                </div>
+                
+                <header class="mb-5">
+                    <h1 class="display-5 fw-bold mb-4">{{ post.title }}</h1>
+                    
+                    <div class="d-flex align-items-center mb-4">
+                        <i class="fas fa-user-circle fa-2x text-info me-3"></i>
+                        <div class="me-4">
+                            <div class="fw-bold">{{ post.author }}</div>
+                            <small class="text-muted">Published on {{ post.date }}</small>
+                        </div>
+                        
+                        <!-- Share Buttons -->
+                        <div class="ms-auto">
+                            <div class="btn-group" role="group" aria-label="Share article">
+                                <button type="button" class="btn btn-outline-info btn-sm" onclick="shareArticle('twitter')">
+                                    <i class="fab fa-twitter"></i>
+                                </button>
+                                <button type="button" class="btn btn-outline-info btn-sm" onclick="shareArticle('linkedin')">
+                                    <i class="fab fa-linkedin"></i>
+                                </button>
+                                <button type="button" class="btn btn-outline-info btn-sm" onclick="shareArticle('facebook')">
+                                    <i class="fab fa-facebook"></i>
+                                </button>
+                                <button type="button" class="btn btn-outline-info btn-sm" onclick="copyLink()">
+                                    <i class="fas fa-link"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Featured Image -->
+                    <div class="mb-4">
+                        <img src="{{ post.image }}" 
+                             alt="{{ post.title }}" 
+                             class="img-fluid rounded shadow-lg w-100"
+                             style="max-height: 400px; object-fit: cover;">
+                    </div>
+                </header>
+
+                <!-- Article Content -->
+                <div class="article-content">
+                    {{ post.content|safe }}
+                </div>
+
+                <!-- Article Footer -->
+                <footer class="mt-5 pt-4 border-top">
+                    <div class="row align-items-center">
+                        <div class="col-md-6">
+                            <h6 class="fw-bold mb-2">Share this article</h6>
+                            <div class="d-flex gap-2">
+                                <button class="btn btn-outline-info btn-sm" onclick="shareArticle('twitter')">
+                                    <i class="fab fa-twitter me-1"></i> Twitter
+                                </button>
+                                <button class="btn btn-outline-info btn-sm" onclick="shareArticle('linkedin')">
+                                    <i class="fab fa-linkedin me-1"></i> LinkedIn
+                                </button>
+                                <button class="btn btn-outline-info btn-sm" onclick="shareArticle('facebook')">
+                                    <i class="fab fa-facebook me-1"></i> Facebook
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-md-6 text-md-end">
+                            <a href="{{ url_for('blog') }}" class="btn btn-info">
+                                <i class="fas fa-arrow-left me-2"></i>Back to Blog
+                            </a>
+                        </div>
+                    </div>
+                </footer>
+            </div>
+        </div>
+
+        <!-- Related Articles -->
+        <div class="row justify-content-center mt-5">
+            <div class="col-lg-10">
+                <div class="bg-dark rounded p-5">
+                    <h3 class="fw-bold text-center mb-4">More Articles You Might Like</h3>
+                    <div class="row g-4">
+                        <div class="col-md-4">
+                            <div class="card bg-secondary border-0 h-100">
+                                <img src="https://pixabay.com/get/gd93fd989552b0283f25034c666af6f0e0c635f3d2c50b05ef607d1f921e08343959a383091b4ab5c241a0cd9758c4bc617545856eb5664566b2e5474a59f32f0_1280.jpg" 
+                                     class="card-img-top" alt="Web Development" style="height: 150px; object-fit: cover;">
+                                <div class="card-body">
+                                    <h6 class="card-title">Web Development Best Practices</h6>
+                                    <p class="card-text text-muted small">Essential guidelines for modern web development projects.</p>
+                                    <a href="{{ url_for('blog') }}" class="btn btn-sm btn-outline-info">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4">
+                            <div class="card bg-secondary border-0 h-100">
+                                <img src="https://pixabay.com/get/g2ac07816b1cc765cbe3397442317efe15a09403cdbb6328efa46db81ea726c2cbb0d2f795858b42e475ae35ef88f5561775d33be96323049db589839cada4fc5_1280.jpg" 
+                                     class="card-img-top" alt="SEO Tips" style="height: 150px; object-fit: cover;">
+                                <div class="card-body">
+                                    <h6 class="card-title">Advanced SEO Strategies</h6>
+                                    <p class="card-text text-muted small">Take your SEO to the next level with these proven techniques.</p>
+                                    <a href="{{ url_for('blog') }}" class="btn btn-sm btn-outline-info">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-4">
+                            <div class="card bg-secondary border-0 h-100">
+                                <img src="https://pixabay.com/get/g829c771f880e570ae36a3e0d4d377986516e4c9639908e7f5ee97090ac5f429be40770206d644d3550d1e047ce0e96c39f89b01d1b13024757eb69fe83ad1aee_1280.jpg" 
+                                     class="card-img-top" alt="Mobile Development" style="height: 150px; object-fit: cover;">
+                                <div class="card-body">
+                                    <h6 class="card-title">Mobile App Trends 2025</h6>
+                                    <p class="card-text text-muted small">Discover the latest trends shaping mobile app development.</p>
+                                    <a href="{{ url_for('blog') }}" class="btn btn-sm btn-outline-info">Read More</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+        <div class="row justify-content-center mt-5">
+            <div class="col-lg-8">
+                <div class="bg-info rounded p-5 text-dark text-center">
+                    <h3 class="fw-bold mb-3">Need Expert Help?</h3>
+                    <p class="lead mb-4">Ready to implement these strategies for your business? Our team is here to help you succeed.</p>
+                    <a href="{{ url_for('contact') }}" class="btn btn-dark btn-lg">
+                        <i class="fas fa-comments me-2"></i>Get In Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</article>
+
+<script>
+function shareArticle(platform) {
+    const url = encodeURIComponent(window.location.href);
+    const title = encodeURIComponent('{{ post.title|replace("'", "\\'") }}');
+    const text = encodeURIComponent('{{ post.excerpt|replace("'", "\\'") }}');
+    
+    let shareUrl = '';
+    
+    switch(platform) {
+        case 'twitter':
+            shareUrl = `https://twitter.com/intent/tweet?url=${url}&text=${title}`;
+            break;
+        case 'linkedin':
+            shareUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${url}`;
+            break;
+        case 'facebook':
+            shareUrl = `https://www.facebook.com/sharer/sharer.php?u=${url}`;
+            break;
+    }
+    
+    if (shareUrl) {
+        window.open(shareUrl, '_blank', 'width=600,height=400');
+    }
+}
+
+function copyLink() {
+    navigator.clipboard.writeText(window.location.href).then(function() {
+        // Show temporary success message
+        const btn = event.target.closest('button');
+        const originalHTML = btn.innerHTML;
+        btn.innerHTML = '<i class="fas fa-check"></i>';
+        btn.classList.add('btn-success');
+        btn.classList.remove('btn-outline-info');
+        
+        setTimeout(() => {
+            btn.innerHTML = originalHTML;
+            btn.classList.remove('btn-success');
+            btn.classList.add('btn-outline-info');
+        }, 2000);
+    });
+}
+</script>
+{% endblock %}

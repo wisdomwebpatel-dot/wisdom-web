@@ -1,0 +1,207 @@
+{% extends "base.html" %}
+
+{% block title %}Our Services - WisdomWeb IT Solutions{% endblock %}
+
+{% block description %}Comprehensive IT services including web development, mobile app development, SEO optimization, and UI/UX design. Expert solutions for your business growth.{% endblock %}
+
+{% block content %}
+<section class="py-5 mt-5">
+    <div class="container">
+        <!-- Header -->
+        <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold mb-3">Our Services</h1>
+            <p class="lead text-muted">Comprehensive IT solutions to accelerate your business growth</p>
+        </div>
+
+        <!-- Services Grid -->
+        <div class="row g-5">
+            <!-- Web Development -->
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-lg border-0">
+                    <div class="row g-0 h-100">
+                        <div class="col-md-5">
+                            <img src="https://pixabay.com/get/gd93fd989552b0283f25034c666af6f0e0c635f3d2c50b05ef607d1f921e08343959a383091b4ab5c241a0cd9758c4bc617545856eb5664566b2e5474a59f32f0_1280.jpg" 
+                                 alt="Web Development" class="img-fluid h-100 w-100" style="object-fit: cover;">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body h-100 d-flex flex-column">
+                                <div class="mb-3">
+                                    <i class="fas fa-code fa-2x text-info mb-2"></i>
+                                    <h4 class="card-title">Web Development</h4>
+                                </div>
+                                <p class="card-text flex-grow-1">
+                                    Custom web applications built with modern frameworks and technologies. 
+                                    From simple websites to complex enterprise solutions.
+                                </p>
+                                <ul class="list-unstyled mb-3">
+                                    <li><i class="fas fa-check text-success me-2"></i>Responsive Design</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Performance Optimization</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Modern Frameworks</li>
+                                </ul>
+                                <a href="{{ url_for('web_development') }}" class="btn btn-info mt-auto">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile App Development -->
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-lg border-0">
+                    <div class="row g-0 h-100">
+                        <div class="col-md-5">
+                            <img src="https://pixabay.com/get/g829c771f880e570ae36a3e0d4d377986516e4c9639908e7f5ee97090ac5f429be40770206d644d3550d1e047ce0e96c39f89b01d1b13024757eb69fe83ad1aee_1280.jpg" 
+                                 alt="Mobile App Development" class="img-fluid h-100 w-100" style="object-fit: cover;">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body h-100 d-flex flex-column">
+                                <div class="mb-3">
+                                    <i class="fas fa-mobile-alt fa-2x text-info mb-2"></i>
+                                    <h4 class="card-title">Mobile Apps</h4>
+                                </div>
+                                <p class="card-text flex-grow-1">
+                                    Native and cross-platform mobile applications that deliver exceptional 
+                                    user experiences across iOS and Android platforms.
+                                </p>
+                                <ul class="list-unstyled mb-3">
+                                    <li><i class="fas fa-check text-success me-2"></i>iOS & Android</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Cross-Platform</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>App Store Optimization</li>
+                                </ul>
+                                <a href="{{ url_for('app_development') }}" class="btn btn-info mt-auto">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SEO Optimization -->
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-lg border-0">
+                    <div class="row g-0 h-100">
+                        <div class="col-md-5">
+                            <img src="https://pixabay.com/get/g2ac07816b1cc765cbe3397442317efe15a09403cdbb6328efa46db81ea726c2cbb0d2f795858b42e475ae35ef88f5561775d33be96323049db589839cada4fc5_1280.jpg" 
+                                 alt="SEO Analytics" class="img-fluid h-100 w-100" style="object-fit: cover;">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body h-100 d-flex flex-column">
+                                <div class="mb-3">
+                                    <i class="fas fa-search fa-2x text-info mb-2"></i>
+                                    <h4 class="card-title">SEO Optimization</h4>
+                                </div>
+                                <p class="card-text flex-grow-1">
+                                    Comprehensive SEO strategies to boost your online visibility, 
+                                    drive organic traffic, and improve search engine rankings.
+                                </p>
+                                <ul class="list-unstyled mb-3">
+                                    <li><i class="fas fa-check text-success me-2"></i>Keyword Research</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Technical SEO</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Content Strategy</li>
+                                </ul>
+                                <a href="{{ url_for('seo') }}" class="btn btn-info mt-auto">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- UI/UX Design -->
+            <div class="col-lg-6">
+                <div class="card h-100 shadow-lg border-0">
+                    <div class="row g-0 h-100">
+                        <div class="col-md-5">
+                            <img src="https://pixabay.com/get/g7d932f4841cdea16125590be8cdefc188f46ebf24e33924149f6f5f107838375193215bd51762ae51c1039293536498b610b9d0e0e40f9e42e3d60d2763d53bf_1280.jpg" 
+                                 alt="UI/UX Design" class="img-fluid h-100 w-100" style="object-fit: cover;">
+                        </div>
+                        <div class="col-md-7">
+                            <div class="card-body h-100 d-flex flex-column">
+                                <div class="mb-3">
+                                    <i class="fas fa-paint-brush fa-2x text-info mb-2"></i>
+                                    <h4 class="card-title">UI/UX Design</h4>
+                                </div>
+                                <p class="card-text flex-grow-1">
+                                    Beautiful, intuitive designs that create exceptional user experiences 
+                                    and drive conversions across all digital platforms.
+                                </p>
+                                <ul class="list-unstyled mb-3">
+                                    <li><i class="fas fa-check text-success me-2"></i>User Research</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Wireframing</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Prototyping</li>
+                                </ul>
+                                <a href="{{ url_for('ui_ux') }}" class="btn btn-info mt-auto">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Process Section -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="text-center mb-5">
+                    <h2 class="display-6 fw-bold">Our Process</h2>
+                    <p class="lead text-muted">How we deliver exceptional results</p>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-3 text-center">
+                        <div class="process-step">
+                            <div class="step-number bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 60px; height: 60px;">
+                                <span class="fw-bold fs-4">1</span>
+                            </div>
+                            <h5>Discovery</h5>
+                            <p class="text-muted">We understand your needs, goals, and challenges through detailed consultation.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-3 text-center">
+                        <div class="process-step">
+                            <div class="step-number bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 60px; height: 60px;">
+                                <span class="fw-bold fs-4">2</span>
+                            </div>
+                            <h5>Planning</h5>
+                            <p class="text-muted">We create a detailed strategy and roadmap tailored to your specific requirements.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-3 text-center">
+                        <div class="process-step">
+                            <div class="step-number bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 60px; height: 60px;">
+                                <span class="fw-bold fs-4">3</span>
+                            </div>
+                            <h5>Development</h5>
+                            <p class="text-muted">Our expert team brings your vision to life using cutting-edge technologies.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-3 text-center">
+                        <div class="process-step">
+                            <div class="step-number bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 60px; height: 60px;">
+                                <span class="fw-bold fs-4">4</span>
+                            </div>
+                            <h5>Launch</h5>
+                            <p class="text-muted">We deploy your solution and provide ongoing support for continued success.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="text-center mt-5 pt-5">
+            <div class="bg-info rounded p-5 text-dark">
+                <h3 class="fw-bold mb-3">Ready to Transform Your Business?</h3>
+                <p class="lead mb-4">Let's discuss your project and create a customized solution that drives results.</p>
+                <a href="{{ url_for('contact') }}" class="btn btn-dark btn-lg">
+                    <i class="fas fa-rocket me-2"></i>Start Your Project
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

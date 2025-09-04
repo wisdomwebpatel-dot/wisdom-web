@@ -1,0 +1,280 @@
+{% extends "base.html" %}
+
+{% block title %}SEO Optimization Services - WisdomWeb{% endblock %}
+
+{% block description %}Professional SEO services to boost your online visibility, drive organic traffic, and improve search engine rankings. Expert SEO strategies for business growth.{% endblock %}
+
+{% block content %}
+<section class="py-5 mt-5">
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-4">SEO Optimization Services</h1>
+                <p class="lead text-muted mb-4">
+                    Boost your online visibility and drive qualified traffic to your website with our 
+                    comprehensive SEO strategies. Get found by your target audience when they need you most.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="{{ url_for('contact') }}" class="btn btn-info btn-lg">
+                        <i class="fas fa-chart-line me-2"></i>Get SEO Audit
+                    </a>
+                    <a href="#services" class="btn btn-outline-info btn-lg">
+                        <i class="fas fa-list me-2"></i>View Services
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="https://pixabay.com/get/g2ac07816b1cc765cbe3397442317efe15a09403cdbb6328efa46db81ea726c2cbb0d2f795858b42e475ae35ef88f5561775d33be96323049db589839cada4fc5_1280.jpg" 
+                     alt="SEO Analytics Dashboard" 
+                     class="img-fluid rounded shadow-lg">
+            </div>
+        </div>
+
+        <!-- Benefits Section -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h2 class="display-6 fw-bold text-center mb-5">Why SEO Matters for Your Business</h2>
+                <div class="row g-4">
+                    <div class="col-md-4 text-center">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <i class="fas fa-users fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">Increased Visibility</h5>
+                                <p class="card-text text-muted">
+                                    Appear on the first page of search results for keywords that matter to your business.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <i class="fas fa-chart-line fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">Organic Traffic Growth</h5>
+                                <p class="card-text text-muted">
+                                    Drive qualified traffic that converts better than paid advertising.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <div class="card h-100 border-0 shadow-sm">
+                            <div class="card-body">
+                                <i class="fas fa-trophy fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">Brand Authority</h5>
+                                <p class="card-text text-muted">
+                                    Build trust and credibility by ranking high for industry-relevant searches.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services Section -->
+        <div id="services" class="row mb-5">
+            <div class="col-12">
+                <h2 class="display-6 fw-bold text-center mb-5">Our SEO Services</h2>
+                
+                <div class="row g-4">
+                    <div class="col-lg-6">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="fas fa-search fa-2x text-info me-3"></i>
+                                    <h5 class="card-title mb-0">Keyword Research & Strategy</h5>
+                                </div>
+                                <p class="card-text text-muted">
+                                    Comprehensive keyword analysis to identify high-value opportunities 
+                                    and create a data-driven SEO strategy.
+                                </p>
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-check text-success me-2"></i>Competitor analysis</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Long-tail keyword research</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Search intent mapping</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="fas fa-cogs fa-2x text-info me-3"></i>
+                                    <h5 class="card-title mb-0">Technical SEO</h5>
+                                </div>
+                                <p class="card-text text-muted">
+                                    Optimize your website's technical foundation for better crawling, 
+                                    indexing, and overall search performance.
+                                </p>
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-check text-success me-2"></i>Site speed optimization</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Mobile responsiveness</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Schema markup</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="fas fa-edit fa-2x text-info me-3"></i>
+                                    <h5 class="card-title mb-0">Content Optimization</h5>
+                                </div>
+                                <p class="card-text text-muted">
+                                    Create and optimize content that ranks well and provides value 
+                                    to your target audience.
+                                </p>
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-check text-success me-2"></i>On-page optimization</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Content strategy</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Meta tag optimization</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-6">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <div class="d-flex align-items-center mb-3">
+                                    <i class="fas fa-link fa-2x text-info me-3"></i>
+                                    <h5 class="card-title mb-0">Link Building</h5>
+                                </div>
+                                <p class="card-text text-muted">
+                                    Build high-quality backlinks to improve your domain authority 
+                                    and search engine rankings.
+                                </p>
+                                <ul class="list-unstyled">
+                                    <li><i class="fas fa-check text-success me-2"></i>Quality link acquisition</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Guest posting</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Broken link building</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Process Section -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="bg-dark rounded p-5">
+                    <h2 class="display-6 fw-bold text-center mb-5">Our SEO Process</h2>
+                    
+                    <div class="row g-4">
+                        <div class="col-md-3 text-center">
+                            <div class="mb-3">
+                                <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                     style="width: 80px; height: 80px;">
+                                    <i class="fas fa-search fa-2x"></i>
+                                </div>
+                            </div>
+                            <h5>SEO Audit</h5>
+                            <p class="text-muted">
+                                Comprehensive analysis of your current SEO performance and opportunities.
+                            </p>
+                        </div>
+                        
+                        <div class="col-md-3 text-center">
+                            <div class="mb-3">
+                                <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                     style="width: 80px; height: 80px;">
+                                    <i class="fas fa-bullseye fa-2x"></i>
+                                </div>
+                            </div>
+                            <h5>Strategy Development</h5>
+                            <p class="text-muted">
+                                Create a customized SEO strategy based on your business goals and market.
+                            </p>
+                        </div>
+                        
+                        <div class="col-md-3 text-center">
+                            <div class="mb-3">
+                                <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                     style="width: 80px; height: 80px;">
+                                    <i class="fas fa-tools fa-2x"></i>
+                                </div>
+                            </div>
+                            <h5>Implementation</h5>
+                            <p class="text-muted">
+                                Execute SEO improvements across technical, content, and off-page factors.
+                            </p>
+                        </div>
+                        
+                        <div class="col-md-3 text-center">
+                            <div class="mb-3">
+                                <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                     style="width: 80px; height: 80px;">
+                                    <i class="fas fa-chart-bar fa-2x"></i>
+                                </div>
+                            </div>
+                            <h5>Monitor & Optimize</h5>
+                            <p class="text-muted">
+                                Continuous monitoring and optimization to maintain and improve rankings.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Results Section -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="text-center mb-5">
+                    <h2 class="display-6 fw-bold">SEO Results You Can Expect</h2>
+                    <p class="lead text-muted">Measurable improvements that drive business growth</p>
+                </div>
+                
+                <div class="row g-4">
+                    <div class="col-md-4 text-center">
+                        <div class="card border-info">
+                            <div class="card-body">
+                                <div class="display-4 fw-bold text-info mb-2">150%</div>
+                                <h6>Average Traffic Increase</h6>
+                                <p class="text-muted small">Organic traffic growth within 6 months</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <div class="card border-info">
+                            <div class="card-body">
+                                <div class="display-4 fw-bold text-info mb-2">85%</div>
+                                <h6>First Page Rankings</h6>
+                                <p class="text-muted small">Keywords ranking on page 1 of Google</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 text-center">
+                        <div class="card border-info">
+                            <div class="card-body">
+                                <div class="display-4 fw-bold text-info mb-2">300%</div>
+                                <h6>ROI Improvement</h6>
+                                <p class="text-muted small">Return on investment from SEO efforts</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="text-center">
+            <div class="bg-info rounded p-5 text-dark">
+                <h3 class="fw-bold mb-3">Ready to Dominate Search Results?</h3>
+                <p class="lead mb-4">Get a free SEO audit and discover how we can improve your online visibility.</p>
+                <a href="{{ url_for('contact') }}" class="btn btn-dark btn-lg">
+                    <i class="fas fa-rocket me-2"></i>Get Free SEO Audit
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

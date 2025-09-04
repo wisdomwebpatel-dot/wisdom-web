@@ -1,0 +1,374 @@
+{% extends "base.html" %}
+
+{% block title %}UI/UX Design Services - WisdomWeb{% endblock %}
+
+{% block description %}Professional UI/UX design services that create exceptional user experiences. User research, wireframing, prototyping, and visual design for web and mobile applications.{% endblock %}
+
+{% block content %}
+<section class="py-5 mt-5">
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-4">UI/UX Design Services</h1>
+                <p class="lead text-muted mb-4">
+                    Create exceptional user experiences that drive engagement and conversions. 
+                    Our design process combines user research, creative design, and usability testing 
+                    to deliver interfaces that users love.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="{{ url_for('contact') }}" class="btn btn-info btn-lg">
+                        <i class="fas fa-paint-brush me-2"></i>Start Design Project
+                    </a>
+                    <a href="#process" class="btn btn-outline-info btn-lg">
+                        <i class="fas fa-palette me-2"></i>View Process
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="https://pixabay.com/get/g7d932f4841cdea16125590be8cdefc188f46ebf24e33924149f6f5f107838375193215bd51762ae51c1039293536498b610b9d0e0e40f9e42e3d60d2763d53bf_1280.jpg" 
+                     alt="UI/UX Design Process" 
+                     class="img-fluid rounded shadow-lg">
+            </div>
+        </div>
+
+        <!-- Services Overview -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h2 class="display-6 fw-bold text-center mb-5">Our Design Services</h2>
+                
+                <div class="row g-4">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <i class="fas fa-search fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">User Research</h5>
+                                <p class="card-text text-muted">
+                                    Deep understanding of your users through interviews, surveys, and behavioral analysis.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <i class="fas fa-sitemap fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">Information Architecture</h5>
+                                <p class="card-text text-muted">
+                                    Organize content and features in a logical, user-friendly structure.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <i class="fas fa-pencil-ruler fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">Wireframing</h5>
+                                <p class="card-text text-muted">
+                                    Low-fidelity layouts that define structure and functionality before visual design.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-3 col-md-6">
+                        <div class="card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <i class="fas fa-mouse-pointer fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">Interactive Prototypes</h5>
+                                <p class="card-text text-muted">
+                                    Clickable prototypes that simulate the final user experience for testing and validation.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Design Process -->
+        <div id="process" class="row mb-5">
+            <div class="col-12">
+                <div class="bg-dark rounded p-5">
+                    <h2 class="display-6 fw-bold text-center mb-5">Our Design Process</h2>
+                    
+                    <div class="row g-4">
+                        <div class="col-lg-2 col-md-4 text-center">
+                            <div class="mb-3">
+                                <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                     style="width: 80px; height: 80px;">
+                                    <i class="fas fa-users fa-2x"></i>
+                                </div>
+                            </div>
+                            <h6>Research</h6>
+                            <p class="text-muted small">Understand users, market, and business goals</p>
+                        </div>
+                        
+                        <div class="col-lg-2 col-md-4 text-center">
+                            <div class="mb-3">
+                                <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                     style="width: 80px; height: 80px;">
+                                    <i class="fas fa-lightbulb fa-2x"></i>
+                                </div>
+                            </div>
+                            <h6>Ideation</h6>
+                            <p class="text-muted small">Brainstorm solutions and define concepts</p>
+                        </div>
+                        
+                        <div class="col-lg-2 col-md-4 text-center">
+                            <div class="mb-3">
+                                <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                     style="width: 80px; height: 80px;">
+                                    <i class="fas fa-sitemap fa-2x"></i>
+                                </div>
+                            </div>
+                            <h6>Structure</h6>
+                            <p class="text-muted small">Create information architecture and user flows</p>
+                        </div>
+                        
+                        <div class="col-lg-2 col-md-4 text-center">
+                            <div class="mb-3">
+                                <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                     style="width: 80px; height: 80px;">
+                                    <i class="fas fa-pencil-ruler fa-2x"></i>
+                                </div>
+                            </div>
+                            <h6>Wireframes</h6>
+                            <p class="text-muted small">Design low-fidelity layouts and interactions</p>
+                        </div>
+                        
+                        <div class="col-lg-2 col-md-4 text-center">
+                            <div class="mb-3">
+                                <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                     style="width: 80px; height: 80px;">
+                                    <i class="fas fa-palette fa-2x"></i>
+                                </div>
+                            </div>
+                            <h6>Visual Design</h6>
+                            <p class="text-muted small">Apply colors, typography, and visual elements</p>
+                        </div>
+                        
+                        <div class="col-lg-2 col-md-4 text-center">
+                            <div class="mb-3">
+                                <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center" 
+                                     style="width: 80px; height: 80px;">
+                                    <i class="fas fa-vial fa-2x"></i>
+                                </div>
+                            </div>
+                            <h6>Testing</h6>
+                            <p class="text-muted small">Validate designs with user testing and feedback</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Design Principles -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h2 class="display-6 fw-bold text-center mb-5">Our Design Principles</h2>
+                
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <i class="fas fa-heart fa-3x text-danger mb-3"></i>
+                            <h5>User-Centered</h5>
+                            <p class="text-muted">
+                                Every design decision is made with the user in mind. We prioritize user needs, 
+                                behaviors, and goals throughout the design process.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <i class="fas fa-eye fa-3x text-info mb-3"></i>
+                            <h5>Visually Appealing</h5>
+                            <p class="text-muted">
+                                Beautiful designs that create emotional connections while maintaining 
+                                brand consistency and modern aesthetic principles.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <i class="fas fa-universal-access fa-3x text-success mb-3"></i>
+                            <h5>Accessible</h5>
+                            <p class="text-muted">
+                                Inclusive designs that work for everyone, following accessibility 
+                                guidelines and best practices for users with disabilities.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tools & Technologies -->
+        <div class="row mb-5">
+            <div class="col-lg-6">
+                <h3 class="fw-bold mb-4">Design Tools We Use</h3>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-center p-3 bg-secondary rounded">
+                            <i class="fab fa-figma fa-2x text-primary me-3"></i>
+                            <div>
+                                <h6 class="mb-1">Figma</h6>
+                                <small class="text-muted">Collaborative design and prototyping</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-center p-3 bg-secondary rounded">
+                            <i class="fas fa-vector-square fa-2x text-info me-3"></i>
+                            <div>
+                                <h6 class="mb-1">Adobe XD</h6>
+                                <small class="text-muted">UI/UX design and prototyping</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-center p-3 bg-secondary rounded">
+                            <i class="fab fa-sketch fa-2x text-warning me-3"></i>
+                            <div>
+                                <h6 class="mb-1">Sketch</h6>
+                                <small class="text-muted">Vector-based design tool</small>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-center p-3 bg-secondary rounded">
+                            <i class="fas fa-chart-line fa-2x text-success me-3"></i>
+                            <div>
+                                <h6 class="mb-1">Analytics Tools</h6>
+                                <small class="text-muted">User behavior analysis</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <h3 class="fw-bold mb-4">What You Get</h3>
+                <ul class="list-unstyled">
+                    <li class="d-flex align-items-start mb-3">
+                        <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                        <div>
+                            <h6 class="mb-1">User Research Report</h6>
+                            <small class="text-muted">Comprehensive analysis of your target users</small>
+                        </div>
+                    </li>
+                    <li class="d-flex align-items-start mb-3">
+                        <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                        <div>
+                            <h6 class="mb-1">Wireframes & User Flows</h6>
+                            <small class="text-muted">Detailed structure and navigation design</small>
+                        </div>
+                    </li>
+                    <li class="d-flex align-items-start mb-3">
+                        <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                        <div>
+                            <h6 class="mb-1">High-Fidelity Mockups</h6>
+                            <small class="text-muted">Pixel-perfect visual designs</small>
+                        </div>
+                    </li>
+                    <li class="d-flex align-items-start mb-3">
+                        <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                        <div>
+                            <h6 class="mb-1">Interactive Prototypes</h6>
+                            <small class="text-muted">Clickable demos for testing</small>
+                        </div>
+                    </li>
+                    <li class="d-flex align-items-start mb-3">
+                        <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                        <div>
+                            <h6 class="mb-1">Design System</h6>
+                            <small class="text-muted">Reusable components and guidelines</small>
+                        </div>
+                    </li>
+                    <li class="d-flex align-items-start">
+                        <i class="fas fa-check-circle text-success me-3 mt-1"></i>
+                        <div>
+                            <h6 class="mb-1">Developer Handoff</h6>
+                            <small class="text-muted">Assets and specifications for development</small>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Portfolio Preview -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h3 class="fw-bold text-center mb-4">Design Portfolio Highlights</h3>
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <img src="https://pixabay.com/get/g7d932f4841cdea16125590be8cdefc188f46ebf24e33924149f6f5f107838375193215bd51762ae51c1039293536498b610b9d0e0e40f9e42e3d60d2763d53bf_1280.jpg" 
+                                 class="card-img-top" alt="Mobile App Design" style="height: 200px; object-fit: cover;">
+                            <div class="card-body">
+                                <h6 class="card-title">E-learning Mobile App</h6>
+                                <p class="card-text text-muted small">
+                                    Complete UI/UX redesign that increased user engagement by 200% and reduced bounce rate by 45%.
+                                </p>
+                                <div class="d-flex flex-wrap gap-1">
+                                    <span class="badge bg-info">Mobile Design</span>
+                                    <span class="badge bg-secondary">Education</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <img src="https://pixabay.com/get/gd93fd989552b0283f25034c666af6f0e0c635f3d2c50b05ef607d1f921e08343959a383091b4ab5c241a0cd9758c4bc617545856eb5664566b2e5474a59f32f0_1280.jpg" 
+                                 class="card-img-top" alt="Web Application Design" style="height: 200px; object-fit: cover;">
+                            <div class="card-body">
+                                <h6 class="card-title">SaaS Dashboard</h6>
+                                <p class="card-text text-muted small">
+                                    Data-heavy dashboard redesign that improved user task completion rate by 180% and user satisfaction scores.
+                                </p>
+                                <div class="d-flex flex-wrap gap-1">
+                                    <span class="badge bg-info">Web Design</span>
+                                    <span class="badge bg-secondary">SaaS</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="card border-0 shadow-sm h-100">
+                            <img src="https://pixabay.com/get/g240ce623e297c81c30b7efd566cc778f35a8caf1d232b8154cb86b07f6cdbefffbfb57ef41c8f4a4eb0467fcf714c3697da80671e6088972d80c3716bb43acad_1280.jpg" 
+                                 class="card-img-top" alt="E-commerce Design" style="height: 200px; object-fit: cover;">
+                            <div class="card-body">
+                                <h6 class="card-title">E-commerce Platform</h6>
+                                <p class="card-text text-muted small">
+                                    Complete online store redesign that increased conversion rates by 150% and average order value by 85%.
+                                </p>
+                                <div class="d-flex flex-wrap gap-1">
+                                    <span class="badge bg-info">E-commerce</span>
+                                    <span class="badge bg-secondary">Retail</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="text-center">
+            <div class="bg-info rounded p-5 text-dark">
+                <h3 class="fw-bold mb-3">Ready to Create Amazing User Experiences?</h3>
+                <p class="lead mb-4">Let's design interfaces that your users will love and remember.</p>
+                <a href="{{ url_for('contact') }}" class="btn btn-dark btn-lg">
+                    <i class="fas fa-paint-brush me-2"></i>Start Your Design Project
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

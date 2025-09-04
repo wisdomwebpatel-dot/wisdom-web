@@ -1,0 +1,326 @@
+{% extends "base.html" %}
+
+{% block title %}Web Development Services - WisdomWeb{% endblock %}
+
+{% block description %}Professional web development services using modern technologies. Custom websites, web applications, and e-commerce solutions built for performance and scalability.{% endblock %}
+
+{% block content %}
+<section class="py-5 mt-5">
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-4">Web Development Services</h1>
+                <p class="lead text-muted mb-4">
+                    Create powerful, scalable web applications that drive business growth. 
+                    From simple websites to complex enterprise solutions, we build digital experiences that work.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="{{ url_for('contact') }}" class="btn btn-info btn-lg">
+                        <i class="fas fa-code me-2"></i>Start Your Project
+                    </a>
+                    <a href="#technologies" class="btn btn-outline-info btn-lg">
+                        <i class="fas fa-laptop-code me-2"></i>View Technologies
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="https://pixabay.com/get/gd93fd989552b0283f25034c666af6f0e0c635f3d2c50b05ef607d1f921e08343959a383091b4ab5c241a0cd9758c4bc617545856eb5664566b2e5474a59f32f0_1280.jpg" 
+                     alt="Web Development Workspace" 
+                     class="img-fluid rounded shadow-lg">
+            </div>
+        </div>
+
+        <!-- Services Overview -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h2 class="display-6 fw-bold text-center mb-5">What We Build</h2>
+                
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <i class="fas fa-globe fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">Corporate Websites</h5>
+                                <p class="card-text text-muted">
+                                    Professional business websites that establish credibility and drive conversions.
+                                </p>
+                                <ul class="list-unstyled text-start">
+                                    <li><i class="fas fa-check text-success me-2"></i>Responsive design</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>CMS integration</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>SEO optimization</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <i class="fas fa-shopping-cart fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">E-Commerce Platforms</h5>
+                                <p class="card-text text-muted">
+                                    Full-featured online stores with payment processing and inventory management.
+                                </p>
+                                <ul class="list-unstyled text-start">
+                                    <li><i class="fas fa-check text-success me-2"></i>Payment gateways</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Inventory tracking</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Order management</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <i class="fas fa-cogs fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">Web Applications</h5>
+                                <p class="card-text text-muted">
+                                    Custom web applications tailored to your specific business processes and needs.
+                                </p>
+                                <ul class="list-unstyled text-start">
+                                    <li><i class="fas fa-check text-success me-2"></i>Custom functionality</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Database integration</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>API development</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Technologies Section -->
+        <div id="technologies" class="row mb-5">
+            <div class="col-12">
+                <div class="bg-dark rounded p-5">
+                    <h2 class="display-6 fw-bold text-center mb-5">Technologies We Use</h2>
+                    
+                    <div class="row g-4">
+                        <div class="col-md-6">
+                            <h5 class="text-info mb-3">Frontend Technologies</h5>
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fab fa-html5 fa-2x text-warning me-3"></i>
+                                        <span>HTML5 & CSS3</span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fab fa-js-square fa-2x text-warning me-3"></i>
+                                        <span>JavaScript (ES6+)</span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fab fa-react fa-2x text-info me-3"></i>
+                                        <span>React.js</span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fab fa-vuejs fa-2x text-success me-3"></i>
+                                        <span>Vue.js</span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fab fa-angular fa-2x text-danger me-3"></i>
+                                        <span>Angular</span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fab fa-bootstrap fa-2x text-primary me-3"></i>
+                                        <span>Bootstrap</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <h5 class="text-info mb-3">Backend Technologies</h5>
+                            <div class="row g-3">
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fab fa-node-js fa-2x text-success me-3"></i>
+                                        <span>Node.js</span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fab fa-python fa-2x text-warning me-3"></i>
+                                        <span>Python/Django</span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fab fa-php fa-2x text-primary me-3"></i>
+                                        <span>PHP/Laravel</span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-database fa-2x text-info me-3"></i>
+                                        <span>MongoDB</span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-database fa-2x text-warning me-3"></i>
+                                        <span>PostgreSQL</span>
+                                    </div>
+                                </div>
+                                <div class="col-6">
+                                    <div class="d-flex align-items-center">
+                                        <i class="fas fa-cloud fa-2x text-success me-3"></i>
+                                        <span>AWS/Azure</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Development Process -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h2 class="display-6 fw-bold text-center mb-5">Our Development Process</h2>
+                
+                <div class="row g-4">
+                    <div class="col-md-2 text-center">
+                        <div class="process-step">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 60px; height: 60px;">
+                                <span class="fw-bold">1</span>
+                            </div>
+                            <h6>Discovery</h6>
+                            <p class="text-muted small">Requirements gathering and analysis</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-2 text-center">
+                        <div class="process-step">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 60px; height: 60px;">
+                                <span class="fw-bold">2</span>
+                            </div>
+                            <h6>Planning</h6>
+                            <p class="text-muted small">Architecture design and technology selection</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-2 text-center">
+                        <div class="process-step">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 60px; height: 60px;">
+                                <span class="fw-bold">3</span>
+                            </div>
+                            <h6>Design</h6>
+                            <p class="text-muted small">UI/UX design and prototyping</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-2 text-center">
+                        <div class="process-step">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 60px; height: 60px;">
+                                <span class="fw-bold">4</span>
+                            </div>
+                            <h6>Development</h6>
+                            <p class="text-muted small">Coding and feature implementation</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-2 text-center">
+                        <div class="process-step">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 60px; height: 60px;">
+                                <span class="fw-bold">5</span>
+                            </div>
+                            <h6>Testing</h6>
+                            <p class="text-muted small">Quality assurance and bug fixes</p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-2 text-center">
+                        <div class="process-step">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 60px; height: 60px;">
+                                <span class="fw-bold">6</span>
+                            </div>
+                            <h6>Launch</h6>
+                            <p class="text-muted small">Deployment and maintenance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="row mb-5">
+            <div class="col-lg-6">
+                <h3 class="fw-bold mb-4">Why Choose Our Web Development Services?</h3>
+                <div class="row g-3">
+                    <div class="col-12">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-mobile-alt fa-lg text-info me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Mobile-First Design</h6>
+                                <p class="text-muted small mb-0">Optimized for all devices and screen sizes</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-tachometer-alt fa-lg text-info me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Performance Optimized</h6>
+                                <p class="text-muted small mb-0">Fast loading times and smooth user experience</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-shield-alt fa-lg text-info me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Security First</h6>
+                                <p class="text-muted small mb-0">Built with security best practices in mind</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-expand-arrows-alt fa-lg text-info me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Scalable Solutions</h6>
+                                <p class="text-muted small mb-0">Grow with your business needs</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="https://pixabay.com/get/gd451050736cc8e06446ec3a9af8131d3d1f33e6cd987f288f552867f75e5a81f60c6384a9a8a16764a67367e7665267881c067be650caeb3a62d1736a7dcc418_1280.png" 
+                     alt="Web Development Tools" 
+                     class="img-fluid rounded shadow">
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="text-center">
+            <div class="bg-info rounded p-5 text-dark">
+                <h3 class="fw-bold mb-3">Ready to Build Your Next Web Project?</h3>
+                <p class="lead mb-4">Let's create a powerful web solution that drives your business forward.</p>
+                <a href="{{ url_for('contact') }}" class="btn btn-dark btn-lg">
+                    <i class="fas fa-code me-2"></i>Start Your Project
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

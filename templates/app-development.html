@@ -1,0 +1,366 @@
+{% extends "base.html" %}
+
+{% block title %}Mobile App Development Services - WisdomWeb{% endblock %}
+
+{% block description %}Professional mobile app development for iOS and Android. Native and cross-platform mobile applications with exceptional user experiences and performance.{% endblock %}
+
+{% block content %}
+<section class="py-5 mt-5">
+    <div class="container">
+        <!-- Hero Section -->
+        <div class="row align-items-center mb-5">
+            <div class="col-lg-6">
+                <h1 class="display-4 fw-bold mb-4">Mobile App Development</h1>
+                <p class="lead text-muted mb-4">
+                    Transform your ideas into powerful mobile applications. We create native and cross-platform 
+                    apps that deliver exceptional user experiences across iOS and Android platforms.
+                </p>
+                <div class="d-flex flex-wrap gap-3">
+                    <a href="{{ url_for('contact') }}" class="btn btn-info btn-lg">
+                        <i class="fas fa-mobile-alt me-2"></i>Start Your App
+                    </a>
+                    <a href="#platforms" class="btn btn-outline-info btn-lg">
+                        <i class="fas fa-code me-2"></i>View Platforms
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="https://pixabay.com/get/g829c771f880e570ae36a3e0d4d377986516e4c9639908e7f5ee97090ac5f429be40770206d644d3550d1e047ce0e96c39f89b01d1b13024757eb69fe83ad1aee_1280.jpg" 
+                     alt="Mobile App Development" 
+                     class="img-fluid rounded shadow-lg">
+            </div>
+        </div>
+
+        <!-- App Types -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h2 class="display-6 fw-bold text-center mb-5">Types of Apps We Build</h2>
+                
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <i class="fas fa-store fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">E-Commerce Apps</h5>
+                                <p class="card-text text-muted">
+                                    Mobile shopping experiences with secure payments, inventory management, and user accounts.
+                                </p>
+                                <ul class="list-unstyled text-start">
+                                    <li><i class="fas fa-check text-success me-2"></i>Payment integration</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Push notifications</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Offline browsing</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <i class="fas fa-users fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">Social & Community</h5>
+                                <p class="card-text text-muted">
+                                    Connect people through engaging social features, messaging, and community building.
+                                </p>
+                                <ul class="list-unstyled text-start">
+                                    <li><i class="fas fa-check text-success me-2"></i>Real-time messaging</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Social feeds</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Media sharing</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="card h-100 shadow-sm border-0">
+                            <div class="card-body text-center">
+                                <i class="fas fa-briefcase fa-3x text-info mb-3"></i>
+                                <h5 class="card-title">Business & Productivity</h5>
+                                <p class="card-text text-muted">
+                                    Streamline business processes with custom apps for productivity and workflow management.
+                                </p>
+                                <ul class="list-unstyled text-start">
+                                    <li><i class="fas fa-check text-success me-2"></i>Task management</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Data synchronization</li>
+                                    <li><i class="fas fa-check text-success me-2"></i>Analytics dashboard</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Platforms Section -->
+        <div id="platforms" class="row mb-5">
+            <div class="col-12">
+                <div class="bg-dark rounded p-5">
+                    <h2 class="display-6 fw-bold text-center mb-5">Development Platforms</h2>
+                    
+                    <div class="row g-4">
+                        <div class="col-lg-4">
+                            <div class="card bg-secondary border-0 h-100">
+                                <div class="card-body text-center">
+                                    <i class="fab fa-apple fa-4x text-light mb-3"></i>
+                                    <h5 class="card-title">iOS Development</h5>
+                                    <p class="card-text text-muted">
+                                        Native iOS apps using Swift and Objective-C for optimal performance and platform-specific features.
+                                    </p>
+                                    <ul class="list-unstyled text-start">
+                                        <li><i class="fas fa-check text-success me-2"></i>Swift & Objective-C</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Xcode Development</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>App Store Optimization</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>iOS-specific Features</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4">
+                            <div class="card bg-secondary border-0 h-100">
+                                <div class="card-body text-center">
+                                    <i class="fab fa-android fa-4x text-success mb-3"></i>
+                                    <h5 class="card-title">Android Development</h5>
+                                    <p class="card-text text-muted">
+                                        Native Android apps using Kotlin and Java with Material Design principles.
+                                    </p>
+                                    <ul class="list-unstyled text-start">
+                                        <li><i class="fas fa-check text-success me-2"></i>Kotlin & Java</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Android Studio</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Google Play Store</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Material Design</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-4">
+                            <div class="card bg-secondary border-0 h-100">
+                                <div class="card-body text-center">
+                                    <i class="fas fa-mobile-alt fa-4x text-info mb-3"></i>
+                                    <h5 class="card-title">Cross-Platform</h5>
+                                    <p class="card-text text-muted">
+                                        Write once, deploy everywhere with React Native and Flutter for faster development.
+                                    </p>
+                                    <ul class="list-unstyled text-start">
+                                        <li><i class="fas fa-check text-success me-2"></i>React Native</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Flutter</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Code Reusability</li>
+                                        <li><i class="fas fa-check text-success me-2"></i>Faster Time-to-Market</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Development Process -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h2 class="display-6 fw-bold text-center mb-5">Our App Development Process</h2>
+                
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 80px; height: 80px;">
+                                <i class="fas fa-lightbulb fa-2x"></i>
+                            </div>
+                            <h5>Ideation & Strategy</h5>
+                            <p class="text-muted">
+                                We work with you to refine your app idea, define target audience, and create a comprehensive strategy.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 80px; height: 80px;">
+                                <i class="fas fa-pencil-ruler fa-2x"></i>
+                            </div>
+                            <h5>Design & Prototyping</h5>
+                            <p class="text-muted">
+                                Create intuitive UI/UX designs and interactive prototypes to visualize the final product.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 80px; height: 80px;">
+                                <i class="fas fa-code fa-2x"></i>
+                            </div>
+                            <h5>Development & Testing</h5>
+                            <p class="text-muted">
+                                Build your app using agile methodology with continuous testing and quality assurance.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 80px; height: 80px;">
+                                <i class="fas fa-rocket fa-2x"></i>
+                            </div>
+                            <h5>Launch & Deployment</h5>
+                            <p class="text-muted">
+                                Deploy your app to App Store and Google Play with optimized listings and launch strategy.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 80px; height: 80px;">
+                                <i class="fas fa-chart-line fa-2x"></i>
+                            </div>
+                            <h5>Analytics & Optimization</h5>
+                            <p class="text-muted">
+                                Monitor app performance, user behavior, and implement improvements based on data insights.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-4">
+                        <div class="text-center">
+                            <div class="bg-info text-dark rounded-circle d-inline-flex align-items-center justify-content-center mb-3" 
+                                 style="width: 80px; height: 80px;">
+                                <i class="fas fa-tools fa-2x"></i>
+                            </div>
+                            <h5>Maintenance & Support</h5>
+                            <p class="text-muted">
+                                Ongoing maintenance, updates, and support to keep your app running smoothly and up-to-date.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Features Section -->
+        <div class="row mb-5">
+            <div class="col-lg-6">
+                <h3 class="fw-bold mb-4">Key Features We Implement</h3>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-bell fa-lg text-info me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Push Notifications</h6>
+                                <p class="text-muted small mb-0">Engage users with timely updates</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-user-lock fa-lg text-info me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">User Authentication</h6>
+                                <p class="text-muted small mb-0">Secure login and user management</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-sync fa-lg text-info me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Real-time Sync</h6>
+                                <p class="text-muted small mb-0">Data synchronization across devices</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-map-marker-alt fa-lg text-info me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Location Services</h6>
+                                <p class="text-muted small mb-0">GPS and location-based features</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-credit-card fa-lg text-info me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Payment Integration</h6>
+                                <p class="text-muted small mb-0">Secure payment processing</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="d-flex align-items-start">
+                            <i class="fas fa-share-alt fa-lg text-info me-3 mt-1"></i>
+                            <div>
+                                <h6 class="mb-1">Social Integration</h6>
+                                <p class="text-muted small mb-0">Social media sharing and login</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center">
+                <img src="https://pixabay.com/get/gb5f2e5f3441260bf6b58f4d06e1dbc95f8e717bbb6b1f9e9a872c0d6ec5d890685229ca838b6fcb5b6feed2c42a8b5486ef4c0082e6c9a3d64586e1e5efb0164_1280.jpg" 
+                     alt="Mobile App Features" 
+                     class="img-fluid rounded shadow">
+            </div>
+        </div>
+
+        <!-- Comparison Table -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <h3 class="fw-bold text-center mb-4">Native vs Cross-Platform Development</h3>
+                <div class="table-responsive">
+                    <table class="table table-dark table-striped">
+                        <thead>
+                            <tr>
+                                <th scope="col">Feature</th>
+                                <th scope="col">Native Development</th>
+                                <th scope="col">Cross-Platform</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Performance</th>
+                                <td><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i> Excellent</td>
+                                <td><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="far fa-star"></i> Very Good</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Development Speed</th>
+                                <td><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="far fa-star"></i><i class="far fa-star"></i> Good</td>
+                                <td><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i> Excellent</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Cost Effectiveness</th>
+                                <td><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="far fa-star"></i><i class="far fa-star"></i> Good</td>
+                                <td><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i> Excellent</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Platform Features</th>
+                                <td><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i> Full Access</td>
+                                <td><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="fas fa-star text-warning"></i><i class="far fa-star"></i> Most Features</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="text-center">
+            <div class="bg-info rounded p-5 text-dark">
+                <h3 class="fw-bold mb-3">Ready to Build Your Mobile App?</h3>
+                <p class="lead mb-4">Turn your app idea into reality with our expert mobile development team.</p>
+                <a href="{{ url_for('contact') }}" class="btn btn-dark btn-lg">
+                    <i class="fas fa-mobile-alt me-2"></i>Start Your App Project
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

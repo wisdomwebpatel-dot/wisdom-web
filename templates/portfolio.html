@@ -1,0 +1,347 @@
+{% extends "base.html" %}
+
+{% block title %}Portfolio - WisdomWeb Project Showcase{% endblock %}
+
+{% block description %}Explore WisdomWeb's portfolio of successful web development, mobile app, SEO, and UI/UX design projects. See our work and client success stories.{% endblock %}
+
+{% block content %}
+<section class="py-5 mt-5">
+    <div class="container">
+        <!-- Header -->
+        <div class="text-center mb-5">
+            <h1 class="display-4 fw-bold mb-3">Our Portfolio</h1>
+            <p class="lead text-muted">Showcasing successful projects that drive business growth and user engagement</p>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="row mb-5">
+            <div class="col-12">
+                <div class="d-flex flex-wrap justify-content-center gap-2 mb-4">
+                    <button class="btn btn-outline-info active" data-filter="all">All Projects</button>
+                    <button class="btn btn-outline-info" data-filter="web">Web Development</button>
+                    <button class="btn btn-outline-info" data-filter="mobile">Mobile Apps</button>
+                    <button class="btn btn-outline-info" data-filter="seo">SEO Tools</button>
+                    <button class="btn btn-outline-info" data-filter="design">UI/UX Design</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Portfolio Grid -->
+        <div class="row g-4 portfolio-grid" id="portfolioGrid">
+            {% for project in projects %}
+            <div class="col-lg-6 portfolio-item" data-category="{{ project.category.lower().replace(' ', '-').replace('/', '-') }}">
+                <div class="card bg-secondary border-0 shadow-lg h-100 hover-lift">
+                    <div class="position-relative overflow-hidden">
+                        <img src="{{ project.image }}" 
+                             alt="{{ project.title }}" 
+                             class="card-img-top project-image" 
+                             style="height: 300px; object-fit: cover; transition: transform 0.3s ease;">
+                        <div class="position-absolute top-0 end-0 m-3">
+                            <span class="badge bg-info text-dark">{{ project.category }}</span>
+                        </div>
+                        <div class="project-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center opacity-0" 
+                             style="background: rgba(0,0,0,0.8); transition: opacity 0.3s ease;">
+                            <div class="text-center">
+                                <button class="btn btn-info btn-lg" onclick="viewProject({{ project.id }})">
+                                    <i class="fas fa-eye me-2"></i>View Details
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body p-4">
+                        <h5 class="card-title fw-bold mb-3">{{ project.title }}</h5>
+                        <p class="card-text text-muted mb-3">{{ project.description }}</p>
+                        
+                        <div class="mb-3">
+                            <h6 class="text-info mb-2">Technologies Used:</h6>
+                            <div class="d-flex flex-wrap gap-1">
+                                {% for tech in project.technologies %}
+                                <span class="badge bg-dark">{{ tech }}</span>
+                                {% endfor %}
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex justify-content-between align-items-center">
+                            <small class="text-muted">{{ project.category }}</small>
+                            <button class="btn btn-outline-info btn-sm" onclick="viewProject({{ project.id }})">
+                                View Project <i class="fas fa-arrow-right ms-1"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+        {% if not projects %}
+        <div class="text-center py-5">
+            <i class="fas fa-folder-open fa-4x text-muted mb-3"></i>
+            <h4 class="text-muted">No projects available</h4>
+            <p class="text-muted">Check back soon for our latest work!</p>
+        </div>
+        {% endif %}
+
+        <!-- Project Statistics -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="bg-dark rounded p-5">
+                    <h3 class="fw-bold text-center mb-5">Project Success Metrics</h3>
+                    
+                    <div class="row g-4">
+                        <div class="col-lg-3 col-md-6 text-center">
+                            <div class="bg-info text-dark rounded p-4">
+                                <div class="display-4 fw-bold mb-2">98%</div>
+                                <h6>Client Satisfaction</h6>
+                                <small>Based on project completion surveys</small>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-3 col-md-6 text-center">
+                            <div class="bg-info text-dark rounded p-4">
+                                <div class="display-4 fw-bold mb-2">250%</div>
+                                <h6>Average ROI Increase</h6>
+                                <small>Return on investment for our clients</small>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-3 col-md-6 text-center">
+                            <div class="bg-info text-dark rounded p-4">
+                                <div class="display-4 fw-bold mb-2">95%</div>
+                                <h6>On-Time Delivery</h6>
+                                <small>Projects delivered within timeline</small>
+                            </div>
+                        </div>
+                        
+                        <div class="col-lg-3 col-md-6 text-center">
+                            <div class="bg-info text-dark rounded p-4">
+                                <div class="display-4 fw-bold mb-2">180%</div>
+                                <h6>Performance Improvement</h6>
+                                <small>Average site speed and UX enhancement</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Client Testimonials -->
+        <div class="row mt-5">
+            <div class="col-12">
+                <h3 class="fw-bold text-center mb-5">What Our Clients Say</h3>
+                
+                <div class="row g-4">
+                    <div class="col-lg-4">
+                        <div class="card bg-secondary border-0 h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="bg-info text-dark rounded-circle d-flex align-items-center justify-content-center me-3" 
+                                         style="width: 50px; height: 50px;">
+                                        <i class="fas fa-user fa-lg"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="mb-0">Sarah Mitchell</h6>
+                                        <small class="text-muted">CEO, TechStart Inc.</small>
+                                    </div>
+                                </div>
+                                <p class="text-muted">
+                                    "WisdomWeb transformed our online presence completely. The new website not only looks amazing 
+                                    but has increased our conversions by 300%. Highly recommended!"
+                                </p>
+                                <div class="text-warning">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="card bg-secondary border-0 h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="bg-info text-dark rounded-circle d-flex align-items-center justify-content-center me-3" 
+                                         style="width: 50px; height: 50px;">
+                                        <i class="fas fa-user fa-lg"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="mb-0">Marcus Johnson</h6>
+                                        <small class="text-muted">Founder, EcoSolutions</small>
+                                    </div>
+                                </div>
+                                <p class="text-muted">
+                                    "The mobile app they developed for us has been a game-changer. User engagement is up 400% 
+                                    and our customer satisfaction scores have never been higher."
+                                </p>
+                                <div class="text-warning">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-4">
+                        <div class="card bg-secondary border-0 h-100">
+                            <div class="card-body p-4">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="bg-info text-dark rounded-circle d-flex align-items-center justify-content-center me-3" 
+                                         style="width: 50px; height: 50px;">
+                                        <i class="fas fa-user fa-lg"></i>
+                                    </div>
+                                    <div>
+                                        <h6 class="mb-0">Lisa Chen</h6>
+                                        <small class="text-muted">Marketing Director, Global Retail</small>
+                                    </div>
+                                </div>
+                                <p class="text-muted">
+                                    "Their SEO expertise took our website from page 3 to page 1 rankings for our key terms. 
+                                    Organic traffic increased by 500% in just 6 months."
+                                </p>
+                                <div class="text-warning">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <div class="text-center mt-5">
+            <div class="bg-info rounded p-5 text-dark">
+                <h3 class="fw-bold mb-3">Ready to Start Your Success Story?</h3>
+                <p class="lead mb-4">Let's create the next project that will be featured in our portfolio showcase.</p>
+                <a href="{{ url_for('contact') }}" class="btn btn-dark btn-lg">
+                    <i class="fas fa-rocket me-2"></i>Start Your Project
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Project Detail Modal -->
+<div class="modal fade" id="projectModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content bg-dark">
+            <div class="modal-header border-secondary">
+                <h5 class="modal-title" id="modalTitle">Project Details</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Project details will be loaded here -->
+            </div>
+            <div class="modal-footer border-secondary">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                <a href="{{ url_for('contact') }}" class="btn btn-info">Start Similar Project</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+// Portfolio filtering
+document.addEventListener('DOMContentLoaded', function() {
+    const filterButtons = document.querySelectorAll('[data-filter]');
+    const portfolioItems = document.querySelectorAll('.portfolio-item');
+    
+    filterButtons.forEach(button => {
+        button.addEventListener('click', function() {
+            const filter = this.getAttribute('data-filter');
+            
+            // Update active button
+            filterButtons.forEach(btn => btn.classList.remove('active', 'btn-info'));
+            filterButtons.forEach(btn => btn.classList.add('btn-outline-info'));
+            this.classList.remove('btn-outline-info');
+            this.classList.add('btn-info', 'active');
+            
+            // Filter portfolio items
+            portfolioItems.forEach(item => {
+                const category = item.getAttribute('data-category');
+                if (filter === 'all' || category === filter) {
+                    item.style.display = 'block';
+                    setTimeout(() => {
+                        item.style.opacity = '1';
+                        item.style.transform = 'scale(1)';
+                    }, 50);
+                } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.8)';
+                    setTimeout(() => {
+                        item.style.display = 'none';
+                    }, 300);
+                }
+            });
+        });
+    });
+    
+    // Hover effects for portfolio items
+    const projectItems = document.querySelectorAll('.portfolio-item .card');
+    projectItems.forEach(item => {
+        const image = item.querySelector('.project-image');
+        const overlay = item.querySelector('.project-overlay');
+        
+        item.addEventListener('mouseenter', function() {
+            if (image) image.style.transform = 'scale(1.1)';
+            if (overlay) overlay.style.opacity = '1';
+        });
+        
+        item.addEventListener('mouseleave', function() {
+            if (image) image.style.transform = 'scale(1)';
+            if (overlay) overlay.style.opacity = '0';
+        });
+    });
+});
+
+// View project details
+function viewProject(projectId) {
+    const projects = {{ projects|tojson }};
+    const project = projects.find(p => p.id === projectId);
+    
+    if (project) {
+        document.getElementById('modalTitle').textContent = project.title;
+        document.getElementById('modalBody').innerHTML = `
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="${project.image}" alt="${project.title}" class="img-fluid rounded mb-3">
+                </div>
+                <div class="col-md-6">
+                    <h6 class="text-info mb-2">Category</h6>
+                    <p class="mb-3">${project.category}</p>
+                    
+                    <h6 class="text-info mb-2">Description</h6>
+                    <p class="mb-3">${project.description}</p>
+                    
+                    <h6 class="text-info mb-2">Technologies</h6>
+                    <div class="d-flex flex-wrap gap-1 mb-3">
+                        ${project.technologies.map(tech => `<span class="badge bg-info text-dark">${tech}</span>`).join('')}
+                    </div>
+                    
+                    <h6 class="text-info mb-2">Key Features</h6>
+                    <ul class="text-muted">
+                        <li>Responsive design across all devices</li>
+                        <li>Optimized for performance and SEO</li>
+                        <li>Modern user interface and experience</li>
+                        <li>Secure and scalable architecture</li>
+                    </ul>
+                </div>
+            </div>
+        `;
+        
+        const modal = new bootstrap.Modal(document.getElementById('projectModal'));
+        modal.show();
+    }
+}
+</script>
+{% endblock %}
