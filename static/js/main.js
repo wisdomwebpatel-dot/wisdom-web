@@ -35,7 +35,10 @@ function initializeAnimations() {
 
 // Counter animation
 function animateCounters() {
-    const counters = document.querySelectorAll('[class*="display-"]:contains("%"), [class*="display-"]:contains("+")');
+    const displays = document.querySelectorAll('[class*="display-"]');
+    const counters = Array.from(displays).filter(el => 
+        el.textContent.includes('%') || el.textContent.includes('+')
+    );
     
     counters.forEach(counter => {
         const target = parseInt(counter.textContent.replace(/[^\d]/g, ''));
